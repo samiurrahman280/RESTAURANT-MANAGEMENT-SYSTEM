@@ -243,6 +243,7 @@ public class Registration extends JFrame implements ActionListener{
    
 
 				try{
+					new File("data").mkdirs();
 					BufferedWriter writer = new BufferedWriter(new FileWriter("data\\data.txt", true));
 					writer.write("Name        :  "+t1.getText());
 					writer.write("\nPassword  :  "+PasswordUtil.hash(pa1.getText()));

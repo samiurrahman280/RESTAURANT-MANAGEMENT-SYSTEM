@@ -14,4 +14,4 @@ Register an account first, then log in.
 ## Notes
 - Accounts are saved in `data/data.txt` on your own computer. That folder is created when you register and is not uploaded to GitHub.
 - Passwords are saved as salted PBKDF2 hashes (`PasswordUtil.java`), never as plain text.
-- The pictures in `image/` are simple placeholders. Replace them with real photos of the same file name and size.
+- The pictures and logos in `image/` belong to their owners and are used only for this course project.

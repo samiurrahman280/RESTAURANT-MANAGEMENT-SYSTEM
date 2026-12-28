@@ -176,7 +176,7 @@ public class Login extends JFrame implements ActionListener{
 
 				try {
 					String userNameS = "Name        :  "+t1.getText();
-					String passwordS = "Password  :  "+pa1.getText();
+					String passwordLabel = "Password  :  ";
 
 					BufferedReader reader = new BufferedReader(new FileReader("data\\data.txt"));
 
@@ -191,7 +191,7 @@ public class Login extends JFrame implements ActionListener{
 						if (line.equals(userNameS)) {
 							String line2 = Files.readAllLines(Paths.get("data\\data.txt")).get((i + 1));
 
-							if (line2.equals(passwordS)) {
+							if (line2.startsWith(passwordLabel) && PasswordUtil.verify(pa1.getText(), line2.substring(passwordLabel.length()))) {
 
 								JOptionPane.showMessageDialog(null, "Login Successful.");
 

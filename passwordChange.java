@@ -231,10 +231,10 @@ public class passwordChange extends JFrame implements ActionListener {
                     reader.close();
 
                     String userNameS = "Name        :  "+t1.getText();
-					String passwordS = "Password  :  "+pa1.getText();
+					String passwordLabel = "Password  :  ";
 
 
-                         if(line1.equals(userNameS) && line2.equals(passwordS)){
+                         if(line1.equals(userNameS) && line2.startsWith(passwordLabel) && PasswordUtil.verify(pa1.getText(), line2.substring(passwordLabel.length()))){
                              this.add(P3);
                              P3.add(c1);
                              P2.setVisible(false);
@@ -300,7 +300,7 @@ public class passwordChange extends JFrame implements ActionListener {
 
                                  if(data2.equals(line2))
                                  {
-                                 writer.write("Password  :  "+pa3.getText()+"\n");
+                                 writer.write("Password  :  "+PasswordUtil.hash(pa3.getText())+"\n");
                                  writer.close();
                                  i=i+1;
                                  }

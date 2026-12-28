@@ -162,7 +162,7 @@ public class userinfo extends JFrame implements ActionListener {
             line5 = Files.readAllLines(Paths.get("data\\login data.txt")).get(4);
 
             l2.setText(line1);
-            l3.setText(line2);
+            l3.setText("Password  :  ********");
             l4.setText(line3);
             l5.setText(line4);
             l6.setText(line5);
